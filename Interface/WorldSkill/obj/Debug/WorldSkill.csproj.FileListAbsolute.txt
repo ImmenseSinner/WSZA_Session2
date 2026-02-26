@@ -1,0 +1,29 @@
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.csproj.AssemblyReference.cache
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.Form1.resources
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.Properties.Resources.resources
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.csproj.GenerateResource.cache
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.csproj.CoreCompileInputs.cache
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\bin\Debug\WorldSkill.exe.config
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\bin\Debug\WorldSkill.exe
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\bin\Debug\WorldSkill.pdb
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.exe
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.pdb
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.exe.config
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.AmenitiesDataWindow.resources
+C:\Users\Thabo Digoamaje\source\repos\WorldSkill\WorldSkill\obj\Debug\WorldSkill.ControlWindow.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\bin\Debug\LH_Sess2_0109106308082.exe.config
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\bin\Debug\LH_Sess2_0109106308082.exe
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\bin\Debug\LH_Sess2_0109106308082.pdb
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.csproj.AssemblyReference.cache
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.AmenitiesDataWindow.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.AmenitiesReportWindow.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.ControlWindow.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.Form1.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\LH_Sess2_0109106308082.Properties.Resources.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.TransactionTypesDataWindow.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.dataGridViewTransactionTypesReport.resources
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.csproj.GenerateResource.cache
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\WorldSkill.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\LH_Sess2_0109106308082.exe
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\LH_Sess2_0109106308082.pdb
+C:\Users\Admin\Documents\Worldskill_GUI\WorldSkill\obj\Debug\LH_Sess2_0109106308082.exe.config
